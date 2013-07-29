@@ -1,6 +1,3 @@
-What it can do
---------------
-
 The package includes classes and functions for analysis, preprocessing and plotting data. So far the following methods for analysis are implemented:
 
 * Principal Component Analysis
