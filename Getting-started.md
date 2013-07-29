@@ -9,7 +9,7 @@ Every time when you build a model you get a model object. Every time when you ap
 
 Let me show you this using a simple example  — Principal Component Analysis of People data. The data consists 32 objects (persons from Scandinavia and Mediterrenian countries, both male and female) and 12 variables (height, weight, shoesize, annual income, beer and wine consumption and so on.). We will split the data into two datasets as following:
 
-```r
+```R
 library(mdatools)
 data(People)
 
@@ -20,14 +20,14 @@ tset = people[idx, ]
 
 Now let's build a PCA model and show the object info:
 
-```{r}
+```r
 model = pca(cset, scale = T, info = 'People PCA model')
 show(model)
 ```
 
 First question is where are the scores, variances, residuals and so on? The answer is — they are not parts of the model, they show a result of applying the PCA model to particular 
 
-```{r}
+```r
 model = pca(cset, scale = T, info = 'People PCA model')
 show(model$calres)
 ```
