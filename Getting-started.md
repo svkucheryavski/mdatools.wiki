@@ -1,7 +1,6 @@
 This is a very short introduction to the mdatools ideology based on PCA example. It is assumed that you are acquianted with the method itself.
 
-Models and results
-------------------
+### Models and results
 
 Any method for analysis of data, such as PCA, PLS/PCR/MLR regression, SIMCA classification and so on is represented by two objects — model and result. Each object includes a list with some values as well as a possibility to use corresponding functions that give an access to the functionality of the object.
 
