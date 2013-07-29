@@ -1,5 +1,6 @@
-This is a very short introduction to the mdatools ideology based on PCA example. It is assumed that you are already acquainted with the chemometric methods (at least PCA, PLS and some simple preprocessing).
+This is a very short introduction to the mdatools ideology based on PCA example. It is assumed that you are already acquainted with the chemometric methods (at least PCA, PLS and some simple preprocessing). The tutorial will be eventually extended and updated during the package development.
 
-* [What it can do?](What-it-can-do?)
-* [Models and results]
-* [Plotting options]
+### Outline
+* [What it can do?](What-it-can-do%3F)
+* [Models and results](Models-and-results)
+* [Plotting options](Plotting-options)
