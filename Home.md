@@ -5,4 +5,3 @@ This is a very short introduction to the mdatools ideology based on PCA example.
 * [Models and results](wiki/Models-and-results)
 * [Plotting options](wiki/Plotting-options)
 
-![Test](wiki/images/avatar.jpg)
