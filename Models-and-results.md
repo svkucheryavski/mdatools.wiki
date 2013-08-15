@@ -22,7 +22,7 @@ model = pca(cset, scale = T, info = "People PCA model")
 
 model = selectCompNum(model, 5)
 print(model)
-````
+```
 
 Here `pca` is a function that builds a PCA model and returns the model object. Function `selectCompNum` allows to select an “optimal” number of components for the model. Finally, function `print` prints the model info:
 
@@ -78,4 +78,4 @@ As you can see we have all three types of results now — calibration, cross-va
 > cbind(model$calres$expvar, model$cvres$expvar, model$testres$expvar)
                [,1]        [,2]       [,3]Comp 1  54.23864691 43.30674751 44.8183978Comp 2  20.28232983 20.99943694 17.1681782Comp 3  13.10288913 14.70622977 16.9932063Comp 4   7.88223195 13.00109104  8.0441691Comp 5   2.26858962  3.57562285  4.4311656Comp 6   1.14031431  2.01785501  2.4012850Comp 7   0.47959862  0.76529214  0.7288616Comp 8   0.24185482  0.05667122  0.5221894Comp 9   0.22088015  0.77905369  0.5064012Comp 10  0.11338134  0.65262040  0.2456456Comp 11  0.02928332  0.13937943  0.3145322Comp 12  0.00000000  0.00000000  3.8259682
 ```
-The same methodology is used for any other method, e.g. PLS or SIMCA, . In the next chapter we will see how to use plotting functions for models and results.
+The same methodology is used for any other method, e.g. PLS or SIMCA. In the next chapter we will see how to use plotting functions for models and results.
