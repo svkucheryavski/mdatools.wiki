@@ -37,8 +37,8 @@ pca(data = cset, scale = T, info = "People PCA model")
 
 Major fields and methods:
 `$`loadings - matrix with loadings
-`$`eigenvals - eigenvalues for components
-\$ ncomp - number of calculated components
+´$´eigenvals - eigenvalues for components
+$\$$ ncomp - number of calculated components
 $ncomp.selected - selected number of components
 $center - values for centering data
 $scale - values for scaling data
