@@ -36,9 +36,9 @@ Call:
 pca(data = cset, scale = T, info = "People PCA model")
 
 Major fields and methods:
-\$loadings - matrix with loadings
-\$eigenvals - eigenvalues for components
-$ncomp - number of calculated components
+&#36;loadings - matrix with loadings
+$$eigenvals - eigenvalues for components
+$\$ncomp - number of calculated components
 $ncomp.selected - selected number of components
 $center - values for centering data
 $scale - values for scaling data
@@ -169,6 +169,5 @@ Comp 12  0.00000000  0.00000000  3.8259682
 ```
 
 The same methodology is used for any other method, e.g. PLS or SIMCA. In the next chapter we will see how to use plotting functions for models and results.
-
 
 
