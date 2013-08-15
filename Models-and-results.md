@@ -27,24 +27,24 @@ print(model)
 Here `pca` is a function that builds a PCA model and returns the model object. Function `selectCompNum` allows to select an “optimal” number of components for the model. Finally, function `print` prints the model info:
 
 ``` 
-PCA model (class pca)
-
-Info:
-People PCA model
-
-Call:
-pca(data = cset, scale = T, info = "People PCA model")
-
-Major fields and methods:
-&#36;loadings - matrix with loadings
-$$eigenvals - eigenvalues for components
-$\$ncomp - number of calculated components
-$ncomp.selected - selected number of components
-$center - values for centering data
-$scale - values for scaling data
-$cv - number of segments for cross-validation
-$alpha - significance level for Q2 residuals
-$calres - results (scores, etc) for calibration set
+#PCA model (class pca)
+#
+#Info:
+#People PCA model
+#
+#Call:
+#pca(data = cset, scale = T, info = "People PCA model")
+#
+#Major fields and methods:
+#$loadings - matrix with loadings
+#$eigenvals - eigenvalues for components
+#$ncomp - number of calculated components
+#$ncomp.selected - selected number of components
+#$center - values for centering data
+#$scale - values for scaling data
+#$cv - number of segments for cross-validation
+# $alpha - significance level for Q2 residuals
+# $calres - results (scores, etc) for calibration set
 ``` 
 
  
