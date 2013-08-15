@@ -22,7 +22,7 @@ Most of the parameters from standard R `plot` function, such as `pch`, `lty`, `l
 	plotScores(res, xlab = 'PC1', ylab = 'PC2', main = 'Scores plot')
 	plotScores(res, pch = 18, col = 'red')
 
-![Overwriting default parameters for normal plot](wiki/images/fig3_1.png)
+![Overwriting default parameters for normal plot](images/fig3_1.png)
 
 The following additional parameters can be used (we assume that object `res` is already available).
 
@@ -37,7 +37,7 @@ Parameters `show.labels` and `labels` can be used for showing data object labels
 	plotScores(res, show.labels = T)
 	plotScores(res, show.labels = T, labels = slabels)
 
-![Scores plot with labels](wiki/images/fig3_2.png)
+![Scores plot with labels](images/fig3_2.png)
 
 #### Color groups
 

@@ -6,29 +6,34 @@ Each object includes a list with proper values (e.g. loadings for model, scores 
 
 Let's see how this works using a simple example  — Principal Component Analysis of *People* data. The data consists of 32 objects (persons from Scandinavian and Mediterrenian countries, 16 male and 16 female) and 12 variables (height, weight, shoesize, annual income, beer and wine consumption and so on.). More information about the data can be found using `?People`. We will first load the data matrix and split it into two subsets as following:
 
-
-	library(mdatools)
-	data(People)
+```
+library(mdatools)
+data(People)
 	
-	idx = seq(4, 32, 4)
-	cset = people[-idx, ]
-	tset = people[idx, ]
-
+idx = seq(4, 32, 4)
+cset = people[-idx, ]
+tset = people[idx, ]
+```
 
 So `cset` is our calibration subset we are going to use for building a PCA model and `tset` is a subset we will apply the calibrated model to. Now let's build the model and show a model object info:
 
-	model = pca(cset, scale = T, info = "People PCA model")
+```
+model = pca(cset, scale = T, info = "People PCA model")
 
-	model = selectCompNum(model, 5)
-	print(model)
+model = selectCompNum(model, 5)
+print(model)
+````
 
 Here `pca` is a function that builds a PCA model and returns the model object. Function `selectCompNum` allows to select an “optimal” number of components for the model. Finally, function `print` prints the model info:
- 
-	PCA model (class pca)		Info:	People PCA model		Call:	pca(data = cset, scale = T, info = "People PCA model")		Major fields and methods:	$loadings - matrix with loadings	$eigenvals - eigenvalues for components	$ncomp - number of calculated components	$ncomp.selected - selected number of components	$center - values for centering data	$scale - values for scaling data	$cv - number of segments for cross-validation	$alpha - significance level for Q2 residuals	$calres - results (scores, etc) for calibration set 
+
+``` 
+PCA model (class pca)Info:People PCA modelCall:pca(data = cset, scale = T, info = "People PCA model")Major fields and methods:$loadings - matrix with loadings$eigenvals - eigenvalues for components$ncomp - number of calculated components$ncomp.selected - selected number of components$center - values for centering data$scale - values for scaling data$cv - number of segments for cross-validation$alpha - significance level for Q2 residuals$calres - results (scores, etc) for calibration set``` 
+ 
 As you can see there are no scores, explained variance values, residuals and so on. Because they actually are not part of the PCA model, they are results of applying the model to a calibration set. But loadings, eigenvalues, number of calculated and selected principal components, vectors for centering and scaling the data, number of segments for cross-validation and significance level are model fields:
 
 ```
-> model$loadings[1:4, 1:4]  
+model$loadings[1:4, 1:4]  
+
              Comp 1      Comp 2      Comp 3      Comp 4Height   -0.3792846  0.08004057 -0.06676611  0.04512380Weight   -0.3817929  0.08533809 -0.08527883 -0.04051629Hairleng  0.3513874 -0.22676635 -0.02273504  0.01575716Shoesize -0.3776985  0.12503739 -0.02117369  0.09929010```
 One can also notice one specific field — `$calres` which is in fact a PCA *result object* containing results of applying the model to the calibration set. If we look at the object description we will get the following:
 
