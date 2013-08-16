@@ -26,23 +26,24 @@ print(model)
 
 Here `pca` is a function that builds a PCA model and returns the model object. Function `selectCompNum` allows to select an “optimal” number of components for the model. Finally, function `print` prints the model info:
 
-   PCA model (class pca)
-
-   Info:
-   People PCA model
-
-   Call:
-   pca(data = cset, scale = T, info = "People PCA model")
-   Major fields and methods:
-   $loadings - matrix with loadings
-   $eigenvals - eigenvalues for components
-   $ncomp - number of calculated components
-   $ncomp.selected - selected number of components
-   $center - values for centering data
-   $scale - values for scaling data
-   $cv - number of segments for cross-validation
-   $alpha - significance level for Q2 residuals
-   $calres - results (scores, etc) for calibration set
+    PCA model (class pca)
+    
+    Info:
+    People PCA model
+    
+    Call:
+    pca(data = cset, scale = T, info = "People PCA model")
+    
+    Major fields and methods:
+    $loadings - matrix with loadings
+    $eigenvals - eigenvalues for components
+    $ncomp - number of calculated components
+    $ncomp.selected - selected number of components
+    $center - values for centering data
+    $scale - values for scaling data
+    $cv - number of segments for cross-validation
+    $alpha - significance level for Q2 residuals
+    $calres - results (scores, etc) for calibration set
  
 As you can see there are no scores, explained variance values, residuals and so on. Because they actually are not part of the PCA model, they are results of applying the model to a calibration set. But loadings, eigenvalues, number of calculated and selected principal components, vectors for centering and scaling the data, number of segments for cross-validation and significance level are model fields:
 
