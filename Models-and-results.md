@@ -15,12 +15,14 @@ cset = people[-idx, ]
 tset = people[idx, ]
 ```
 
-So `cset` is our calibration subset we are going to use for building a PCA model and `tset` is a subset we will apply the calibrated model to. Now let's build the model and show a model object info:
+So `cset` is our calibration subset we are going to use for building a PCA model and `tset` is a subset we will apply the calibrated model to. Now let's build the model and show a model object 
 
-    model = pca(cset, scale = T, info = "People PCA model")
+~~~~
+model = pca(cset, scale = T, info = "People PCA model")
 
-    model = selectCompNum(model, 5)
-    print(model)
+model = selectCompNum(model, 5)
+print(model)
+~~~
 
 Here `pca` is a function that builds a PCA model and returns the model object. Function `selectCompNum` allows to select an “optimal” number of components for the model. Finally, function `print` prints the model info:
 
