@@ -17,7 +17,7 @@ tset = people[idx, ]
 
 So `cset` is our calibration subset we are going to use for building a PCA model and `tset` is a subset we will apply the calibrated model to. Now let's build the model and show a model object 
 
-~~~
+~~~r
 model = pca(cset, scale = T, info = "People PCA model")
 
 model = selectCompNum(model, 5)
