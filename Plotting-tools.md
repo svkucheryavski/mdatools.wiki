@@ -51,7 +51,7 @@ It is possible to make color groups of points or lines using vector with values,
 
 ![Scores plot with color groups.](images/fig3_3.png)
 	
-By default a built in color palette, based on a diverging scheme from [colorbrewer2.org]() is used. Alternatively a gray or user defined palette can be applied using parameter `colmap`. In case if user specifies its own colors the palette will be generated as a gradient among them (from two to eight colors can be specified):
+By default a built in color palette, based on a diverging scheme from [colorbrewer2.org](http://colorbrewer2.org) is used. Alternatively a gray or user defined palette can be applied using parameter `colmap`. In case if user specifies its own colors the palette will be generated as a gradient among them (from two to eight colors can be specified):
 
 	par(mfrow = c(1, 2))
 	plotScores(res, cgroup = people[, 'Height'], colmap = 'gray')
@@ -109,7 +109,7 @@ Parameter `legend.position` allows to change the position of the legend (the pos
 
 #### Color maps
 
-Like in normal plots, there are two built in color maps — default, based on [colorbrewer2.org]() (`colmap = "default"`),  and grayscale (`colmap = "gray"`). And similarly a user can define its own color map, e.g. `colmap = c("red", "green")`.
+Like in normal plots, there are two built in color maps — default, based on [colorbrewer2.org](http://colorbrewer2.org) (`colmap = "default"`),  and grayscale (`colmap = "gray"`). And similarly a user can define its own color map, e.g. `colmap = c("red", "green")`.
 
 Colors from the map are used for visual separation of groups of points, lines and bars. It is not possible to colorize the plot elements using values, like in the case of normal plots (`cgroup`).  
 

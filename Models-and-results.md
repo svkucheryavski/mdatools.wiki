@@ -34,7 +34,7 @@ And if we want to look at scores, here is the way:
 
 	> model$calres$scores[1:4, 1:4]	          Comp 1     Comp 2     Comp 3      Comp 4	Lars   -5.108742 -1.2714943  1.0765871  1.08910438	Peter  -3.021811 -0.3163758 -0.2958259 -1.36053121	Rasmus -2.887335 -0.4428721  0.1231706 -1.15070563	Mette   1.116457 -1.3716444 -1.6344512 -0.03803356
 
-Both model and result objects also have related functions, first of all for visualizing various values (e.g. scores plot, loadings plot, etc.). Some of the functions are discussed in the [next chapter](wiki/Plotting-tools), a full list can be found in help for a proper method.
+Both model and result objects also have related functions, first of all for visualizing various values (e.g. scores plot, loadings plot, etc.). Some of the functions are discussed in the [next chapter](Plotting-tools), a full list can be found in help for a proper method.
 
 ### Applying a model to a new data
 
