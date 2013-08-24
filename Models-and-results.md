@@ -4,7 +4,7 @@ Each object includes a list with variables (e.g. loadings for model, scores and 
 
 ### Model calibration
 
-Let's see how this works using a simple example  — Principal Component Analysis of *People* data. The data consists of 32 objects (persons from Scandinavian and Mediterrenian countries, 16 male and 16 female) and 12 variables (height, weight, shoesize, annual income, beer and wine consumption and so on.). More information about the data can be found using `?People`. We will first load the data matrix and split it into two subsets as following:
+Let's see how this works using a simple example  — Principal Component Analysis of *People* data. The data consists of 32 objects (persons from Scandinavian and Mediterranean countries, 16 male and 16 female) and 12 variables (height, weight, shoesize, annual income, beer and wine consumption and so on.). More information about the data can be found using `?People`. We will first load the data matrix and split it into two subsets as following:
 
 	library(mdatools)
 	data(People)
