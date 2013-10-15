@@ -21,7 +21,7 @@ See `?mdatools` for more details.
 
 ### Future release
 
-The next release (expected in late September, 2013) will add the following features and improvements:
+The next release (expected in late October, 2013) will add the following features and improvements:
 
 * SIMCA classification
 * PLS-DA classification
