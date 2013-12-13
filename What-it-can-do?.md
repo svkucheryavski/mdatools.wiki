@@ -1,7 +1,9 @@
 The package includes classes and functions for analysis, preprocessing and plotting data and results. So far the following methods for analysis are implemented:
 
-* Principal Component Analysis
-* Partial Least Squares regression
+* Principal Component Analysis (PCA)
+* Soft Independent Modelling of Class Analogy (SIMCA, for one and multiclass)
+* Partial Least Squares regression (PLS)
+* Partial Least Squares Discriminant Analysis (PLS-DA)
 
 Preprocessing methods include:
 
@@ -21,12 +23,5 @@ See `?mdatools` for more details.
 
 ### Future release
 
-The next release (expected in late October, 2013) will add the following features and improvements:
+The next release (expected in late January, 2014) will be focused on improving functionality, adding unit tests for decrease number of possible bugs and adding more preprocessing methods.
 
-* SIMCA classification
-* PLS-DA classification
-* PCR regression
-* repeated cross-validation
-* ability to make sets of preprocessing methods and apply the set at once
-* preprocessing set as part of any model
-* more preprocessing methods
