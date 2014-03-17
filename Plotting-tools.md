@@ -24,8 +24,6 @@ Most of the parameters from standard R `plot` function, such as `pch`, `lty`, `l
 	plotScores(res, xlab = 'PC1', ylab = 'PC2', main = 'Scores plot')
 	plotScores(res, pch = 18, col = 'red')
 
-![Overwriting default parameters for normal plot](images/fig3_1.png)
-
 The following additional parameters can be used (we assume that object `res` is already available).
 
 #### Labels
