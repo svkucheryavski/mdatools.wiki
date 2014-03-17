@@ -99,7 +99,7 @@ Any model can be validated with cross-validation or/and test set validation. The
 
 Here is how to build a PCA model with full cross-validation and test set validation (we will use `tset` as test data):
 
-	model = pca(cset, scale = T, cv = 1, test.data = tset, info = "PCA model")
+	model = pca(cset, scale = T, cv = 1, x.test = tset, info = "PCA model")
 	model = selectCompNum(model, 5)
 
 Parameter `cv` specifies number of segments for cross-validation, e.g. if `cv = 2` cross-validation with two segments will be used. So far only randomly selected segments are supported, more options, including systematic selection and repeated cross-validation are coming in the next release. For full cross-validation use `cv = 1` like we did in the example above.
