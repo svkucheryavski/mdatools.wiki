@@ -76,7 +76,7 @@ And if we want to look at scores, here is the way:
 
 Both model and result objects also have related functions, first of all for visualizing various values (e.g. scores plot, loadings plot, etc.). Some of the functions are discussed in the [next chapter](Plotting-tools), a full list can be found in help for a proper method.
 
-### Applying a model to a new data
+### Applying model to a new data
 
 The *result object* is also generated every time you apply a model to a new data. Like in many built in R methods, function `predict` is used in this case. The first argument of the function is always a model object. Here is a PCA example (assuming we have already built the model):
 
