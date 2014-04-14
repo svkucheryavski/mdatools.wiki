@@ -10,6 +10,7 @@ Preprocessing methods include:
 * Mean centering, standardization and autoscaling
 * Savitzky-Golay filter for smoothing and derivatives
 * Standard Normal Variate for removing scatter effect from spectral data
+* Multiplicative Scatter Correction
 
 More methods both for analysis and preprocessing are coming. Besides that, some extensions for the basic R plotting functionality have been also implemented and allow to do the following:
 
@@ -20,8 +21,4 @@ More methods both for analysis and preprocessing are coming. Besides that, some 
 * Possibility to show horizontal and vertical lines on the plot with automatically adjusted axes limits.
 
 See `?mdatools` for more details.
-
-### Future release
-
-The next release (expected in late January, 2014) will be focused on improving functionality, adding unit tests for decrease number of possible bugs and adding more preprocessing methods.
 
