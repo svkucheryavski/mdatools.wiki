@@ -111,7 +111,7 @@ And here is the model object info:
 	PCA model (class pca)
 	
 	Call:
-	pca(data = cset, scale = T, cv = 1, test.data = tset)
+	pca(data = cset, scale = T, cv = 1, x.test = tset)
 	
 	Major fields:
 	$loadings - matrix with loadings
