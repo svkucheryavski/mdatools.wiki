@@ -1,4 +1,4 @@
-In *mdatools*, any method for data analysis, such as PCA, PLS regression, SIMCA classification and so on, is represented by two objects — a model and a result. Every time you build a model you get a *model object*. Every time you apply the model to a new dataset you get a *result object*. Thus for PCA, the objects have classes `pca` and `pcares` correspondingly.
+In *mdatools*, any method for data analysis, such as PCA, PLS regression, SIMCA classification and so on, can create two types of objects — a model and a result. Every time you build a model you get a *model object*. Every time you apply the model to a new dataset you get a *result object*. Thus for PCA, the objects have classes `pca` and `pcares` correspondingly.
 
 Each object includes a list with variables (e.g. loadings for model, scores and explained variance for result) as well a number of functions.
 
@@ -6,12 +6,14 @@ Each object includes a list with variables (e.g. loadings for model, scores and 
 
 Let's see how this works using a simple example  — Principal Component Analysis of *People* data. The data consists of 32 objects (persons from Scandinavian and Mediterranean countries, 16 male and 16 female) and 12 variables (height, weight, shoesize, annual income, beer and wine consumption and so on.). More information about the data can be found using `?People`. We will first load the data matrix and split it into two subsets as following:
 
-	library(mdatools)
-	data(People)
+```splus
+library(mdatools)
+data(People)
 		
-	idx = seq(4, 32, 4)
-	cset = people[-idx, ]
-	tset = people[idx, ]
+idx = seq(4, 32, 4)
+cset = people[-idx, ]
+tset = people[idx, ]
+```
 
 So `cset` is our calibration subset we are going to use for building a PCA model and `tset` is a subset we will apply the calibrated model to. Now let's build the model and show the model object info:
 
