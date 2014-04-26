@@ -9,8 +9,8 @@ Here how it works. Say, we need to make a PCA model for data matrix `x` with aut
 m = pca(x, scale = T)
 plotVariance(m)
 
-# select optimal number of components for calculation of proper residuals
-m = selectCompNum(m)
+# select optimal number of components (say, 4) for calculation of proper residuals
+m = selectCompNum(m, 4)
 
 # show plots for model overview
 plot(m)
