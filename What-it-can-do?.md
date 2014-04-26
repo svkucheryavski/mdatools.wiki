@@ -1,7 +1,7 @@
 The package includes classes and functions for analysis, preprocessing and plotting data and results. So far the following methods for analysis are implemented:
 
 * Principal Component Analysis (PCA)
-* Soft Independent Modelling of Class Analogy (SIMCA, for one and multiclass)
+* Soft Independent Modelling of Class Analogy (SIMCA, for one and multiclass classification)
 * Partial Least Squares regression (PLS)
 * Partial Least Squares Discriminant Analysis (PLS-DA)
 
