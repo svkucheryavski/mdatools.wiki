@@ -1,0 +1,26 @@
+The package was created for my introductory PhD course on “Multivariate data analysis” I gave in 2013. Quickly I found out that using R for this course (with all advantages it gives) needs a lot of routing work from students. Of course it is nice when students get to know how to calculate explained variance and residuals manually, make corresponding plots and so on, but for the introductory course these things take too much time, which can be spent for explaining methods and proper interpretation of results. Also when most of the students are R-beginners it leads to numerous typos and errors.
+
+This is actually true for everyday using of these methods, most of the routines can be written ones and simply reused with various options. So it was decided to write a package where most widely used chemometric methods for multivariate data analysis are implemented and which gives also quick and easy-to-use access to results, produced by these methods. First of all numerous plots.
+
+Here how it works. Say, we need to make a PCA model for data matrix `x` with autoscaling. Then make an overview of most important plots and investigate scores and loadings for first three components. The `mdatools` solution will be`
+
+```r
+# make a model and look at the explained variance plot
+m = pca(x, scale = T)
+plotVariance(m)
+
+# select optimal number of components for calculation of proper residuals
+m = selectCompNum(m)
+
+# show plots for model overview
+plot(m)
+
+# show scores plot for PC1 and PC3
+plotScores(m, c(1, 3))
+
+# show loadings plot for the same components
+plotLoadings(m, c(1, 3))
+
+# show the loadings as a set of bar plots
+plotLoadings(m, c(1, 3), type = 'h')
+```
