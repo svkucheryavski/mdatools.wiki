@@ -16,13 +16,15 @@ The result object in most cases uses plots of the normal type. Besides general t
 
 Most of the parameters from standard R `plot` function, such as `pch`, `lty`, `lwd`, `xlab`, `ylab`, `main`, `xlim`, `ylim`, and many others can be used. All plots have default values for all parameters, including limits, labels and a plot title, however if user specifies any of those the default values will be overwritten.
 
-	data(People)
-	model = pca(people, scale = T)
-	res = model$calres
+```splus
+data(People)
+model = pca(people, scale = T)
+res = model$calres
 		
-	par(mfrow = c(1, 2))
-	plotScores(res, xlab = 'PC1', ylab = 'PC2', main = 'Scores plot')
-	plotScores(res, pch = 18, col = 'red')
+par(mfrow = c(1, 2))
+plotScores(res, xlab = 'PC1', ylab = 'PC2', main = 'Scores plot')
+plotScores(res, pch = 18, col = 'red')
+```
 
 The following additional parameters can be used (we assume that object `res` is already available).
 
@@ -30,12 +32,14 @@ The following additional parameters can be used (we assume that object `res` is 
 
 Parameters `show.labels` and `labels` can be used for showing data object labels on the plot. The first is a logical parameter that turns the labels on and off. Parameter `labels` is a vector of labels for the data objects, if it is not specified, row or column names will be used instead. Here is an example with scores plot of People data:
 
-	# make manual labels for scores 
-	slabels = paste('Obj', 1:nrow(people))
+```splus
+# make manual labels for scores 
+slabels = paste('Obj', 1:nrow(people))
 	
-	par(mfrow = c(1, 2))
-	plotScores(res, show.labels = T)
-	plotScores(res, show.labels = T, labels = slabels)
+par(mfrow = c(1, 2))
+plotScores(res, show.labels = T)
+plotScores(res, show.labels = T, labels = slabels)
+```
 
 ![Scores plot with labels.](images/fig3_2.png)
 
@@ -43,17 +47,21 @@ Parameters `show.labels` and `labels` can be used for showing data object labels
 
 It is possible to make color groups of points or lines using vector with values, corresponding to a number of data objects. The values should be specified using parameter `cgroup`. Up to eight groups will be made, if there are more than eight unique values in the vector, the whole range will be divided into eight equal pieces. A color bar legend can be shown to see which color correspond to a particular range, using logical parameter `show.colorbar`. Here is an example with coloring scores plots by height of people:
 
-	par(mfrow = c(1, 2))
-	plotScores(res, cgroup = people[, 'Height'])
-	plotScores(res, cgroup = people[, 'Height'], show.colorbar = F)
+```splus
+par(mfrow = c(1, 2))
+plotScores(res, cgroup = people[, 'Height'])
+plotScores(res, cgroup = people[, 'Height'], show.colorbar = F)
+```
 
 ![Scores plot with color groups.](images/fig3_3.png)
 	
 By default a built in color palette, based on a diverging scheme from [colorbrewer2.org](http://colorbrewer2.org) is used. Alternatively a gray or user defined palette can be applied using parameter `colmap`. In case if user specifies its own colors the palette will be generated as a gradient among them (from two to eight colors can be specified):
 
-	par(mfrow = c(1, 2))
-	plotScores(res, cgroup = people[, 'Height'], colmap = 'gray')
-	plotScores(res, cgroup = people[, 'Height'], colmap = c('red', 'green', 'blue'))
+```splus
+par(mfrow = c(1, 2))
+plotScores(res, cgroup = people[, 'Height'], colmap = 'gray')
+plotScores(res, cgroup = people[, 'Height'], colmap = c('red', 'green', 'blue'))
+```
 
 ![Using different color schemes.](images/fig3_4.png)
 
@@ -65,13 +73,15 @@ The model object in most cases uses plots of the group type. The general setting
 
 Like in standard R `matplot` function, the following parameters: `pch`, `lty`, `lwd`, `xlab`, `ylab`, `main`, `xlim`, `ylim`, and many others can be used. All plots have default values for all parameters, including limits, labels and a plot title, however if user specifies any of those the default values will be overwritten.
 
-	data(People)
-	model = pca(people, scale = T, cv = 1)
-	model = selectCompNum(model, 5)
+```splus
+data(People)
+model = pca(people, scale = T, cv = 1)
+model = selectCompNum(model, 5)
 		
-	par(mfrow = c(1, 2))
-	plotResiduals(model, main = 'Residuals plot', pch = 15)
-	plotResiduals(model, pch = c(18, 15), col = c('red', 'green'))
+par(mfrow = c(1, 2))
+plotResiduals(model, main = 'Residuals plot', pch = 15)
+plotResiduals(model, pch = c(18, 15), col = c('red', 'green'))
+```
 
 ![Overwriting default parameters for group plot](images/fig3_5.png)
 
@@ -81,9 +91,11 @@ The following additional parameters can be used (we assume that object `model` i
 
 The same parameters, like in case of normal plot, — `show.labels` and `labels` can be used for showing data object labels on the plot. However here parameter `labels` should be a matrix of values — one column for each group. Normally the labels are generated automatically, based on names of objects and variables:
 
-	par(mfrow = c(1, 2))
-	plotResiduals(model)
-	plotResiduals(model, show.labels = T)
+```splus
+par(mfrow = c(1, 2))
+plotResiduals(model)
+plotResiduals(model, show.labels = T)
+```
 
 ![Showing labels for group plot](images/fig3_6.png)
 
@@ -91,17 +103,21 @@ The same parameters, like in case of normal plot, — `show.labels` and `labels`
 
 The legend is generated automatically, but user can change its position. Logical parameter `show.legend` turns the legend on (default) and off:
 
-	par(mfrow = c(1, 2))
-	plotResiduals(model, pch = c(15, 17))
-	plotResiduals(model, pch = c(15, 17), show.legend = F)
+```splus
+par(mfrow = c(1, 2))
+plotResiduals(model, pch = c(15, 17))
+plotResiduals(model, pch = c(15, 17), show.legend = F)
+```
 
 ![Turning a legend for a group plot off](images/fig3_7.png)
 
 Parameter `legend.position` allows to change the position of the legend (the possible values are: `topright`, `top`, `topleft`, `bottomright`, `bottom`, `bottomleft`): 
 
-	par(mfrow = c(1, 2))
-	plotResiduals(model, legend.position = 'bottomright')
-	plotResiduals(model, legend.position = 'top')
+```splus
+par(mfrow = c(1, 2))
+plotResiduals(model, legend.position = 'bottomright')
+plotResiduals(model, legend.position = 'top')
+```
 
 ![Changing position of a legend on a group plot](images/fig3_8.png)
 
@@ -118,11 +134,13 @@ Colors from the map are used for visual separation of groups of points, lines an
 
 Logical parameter `show.axes` shows axis lines that cross the origin (0, 0). The parameter is available for scores and loadings scatter plots. There are also some plot specific parameters allowing turn on and off lines on plots, e.g. `show.limits` for significance limits on a residuals plot or `show.line` for target line on a predicted vs. measured plot. If a function shows some specific lines on a plot, look at the help text to find how to turn this option off. 
 
-	par(mfrow = c(1, 2))
-	plotScores(model)
-	plotScores(model, show.axes = F)
-	plotResiduals(model)
-	plotResiduals(model, show.limits = F)
+```splus
+par(mfrow = c(1, 2))
+plotScores(model)
+plotScores(model, show.axes = F)
+plotResiduals(model)
+plotResiduals(model, show.limits = F)
+```
 	
 ![Turning lines off on a scores and residuals plot](images/fig3_9.png)
 
@@ -134,9 +152,11 @@ By default grid is on on most of the plots, if you want to get rid of it use log
 
 Many plots allow to use different representation depending on a type of plot. For example, `plotLoadings` by default shows a scatter plot with loadings for first and second principal components. But if one changes plot type to bar or line, it shows the loading values vs. variable number:
 
-	par(mfrow = c(2, 2))
-	plotLoadings(model)
-	plotLoadings(model, type = "h")
+```splus
+par(mfrow = c(2, 2))
+plotLoadings(model)
+plotLoadings(model, type = "h")
+```
 
 ![Changing type of a plot](images/fig3_10.png)
 
