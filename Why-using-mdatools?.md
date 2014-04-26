@@ -6,6 +6,7 @@ Here how it works. Say, we need to make a PCA model for data matrix `x` with aut
 
 ```splus
 
+# make a model and show explained variance plot
 m = pca(x, scale = T)
 plotVariance(m)
 
