@@ -24,3 +24,5 @@ plotLoadings(m, c(1, 3))
 # show the loadings as a set of bar plots
 plotLoadings(m, c(1, 3), type = 'h')
 ```
+
+Fairly simple, is not it? The other “routine”, which have taken into account is cross-validation — any model can be crossvalidated automatically and model object will contain the validation results, which will also appear on all model plots, etc. See the next chapters for details.
