@@ -4,7 +4,7 @@ This is actually true for everyday using of these methods, most of the routines 
 
 Here how it works. Say, we need to make a PCA model for data matrix `x` with autoscaling. Then make an overview of most important plots and investigate scores and loadings for first three components. The `mdatools` solution will be`
 
-```R
+```
 # make a model and look at the explained variance plot
 m = pca(x, scale = T)
 plotVariance(m)
