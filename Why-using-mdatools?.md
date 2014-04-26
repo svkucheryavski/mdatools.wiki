@@ -26,4 +26,4 @@ plotLoadings(m, c(1, 3))
 plotLoadings(m, c(1, 3), type = 'h')
 ```
 
-Fairly simple, is not it? The other “routine”, which have been taken into account is cross-validation — any model can be crossvalidated automatically and model object will contain the validation results, which will also appear on all model plots, etc. See the next chapters for details.
+Fairly simple, is not it? The other “routine”, which have been taken into account is cross-validation — any model can be cross-validated automatically and the model object will contain the validation results, which will also appear on all model plots, etc. See the next chapters for details.
