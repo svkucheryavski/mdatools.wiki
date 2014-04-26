@@ -116,7 +116,7 @@ Colors from the map are used for visual separation of groups of points, lines an
 
 #### Axes and other lines
 
-Logical parameter `show.axes` shows axis lines that cross the origin (0, 0). The parameter is available for scores and loadings scatter plots. There are also some plot specific parameters allowing turn on and off lines on plots, e.g. `show.limits` for significance limits on a residuals plot or `show.lines` for target line on a predicted vs. measured plot. If a function shows some specific lines on a plot, look at the help text to find how to turn this option off. 
+Logical parameter `show.axes` shows axis lines that cross the origin (0, 0). The parameter is available for scores and loadings scatter plots. There are also some plot specific parameters allowing turn on and off lines on plots, e.g. `show.limits` for significance limits on a residuals plot or `show.line` for target line on a predicted vs. measured plot. If a function shows some specific lines on a plot, look at the help text to find how to turn this option off. 
 
 	par(mfrow = c(1, 2))
 	plotScores(model)
