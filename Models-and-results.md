@@ -8,7 +8,7 @@ Let's see how this works using a simple example  — Principal Component Analysi
 
 ```splus
 library(mdatools)
-data(People)
+data(people)
 		
 idx = seq(4, 32, 4)
 cset = people[-idx, ]
