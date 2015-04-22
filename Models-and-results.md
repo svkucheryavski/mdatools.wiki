@@ -43,7 +43,7 @@ $ncomp.selected - selected number of components
 $center - values for centering data
 $scale - values for scaling data
 $cv - number of segments for cross-validation
-$alpha - significance level for Q2 residuals
+$alpha - significance level for Q residuals
 $calres - results (scores, etc) for calibration set
 ```
 
@@ -69,7 +69,7 @@ Results for PCA decomposition (class pcares)
 Major fields:
 $scores - matrix with score values
 $T2 - matrix with T2 distances
-$Q2 - matrix with Q2 residuals
+$Q - matrix with Q residuals
 $ncomp.selected - selected number of components
 $expvar - explained variance for each component
 $cumexpvar - cumulative explained variance
@@ -101,7 +101,7 @@ Results for PCA decomposition (class pcares)
 Major fields:
 $scores - matrix with score values
 $T2 - matrix with T2 distances
-$Q2 - matrix with Q2 residuals
+$Q - matrix with Q residuals
 $ncomp.selected - selected number of components
 $expvar - explained variance for each component
 $cumexpvar - cumulative explained variance
@@ -118,7 +118,7 @@ model = pca(cset, scale = T, cv = 1, x.test = tset, info = "PCA model")
 model = selectCompNum(model, 5)
 ```
 
-Parameter `cv` specifies number of segments for cross-validation, e.g. if `cv = 2` cross-validation with two segments will be used. So far only randomly selected segments are supported, more options, including systematic selection and repeated cross-validation are coming in one of the next releases. For full cross-validation use `cv = 1` like we did in the example above.
+Parameter `cv` specifies options for cross-validation. If a numeric value is provided then it will be used as number of segments for random cross-validation, e.g. if `cv = 2` cross-validation with two segments will be used. For full cross-validation use `cv = 1` like we did in the example above. For more advanced option you can provide a list with name of cross-validation method, number of segments and number of iterations, e.g. `cv = list('rand', 4, 4)` for running random cross-validation with four segments and four repetitions.
 
 And here is the model object info:
 
@@ -138,7 +138,7 @@ $ncomp.selected - selected number of components
 $center - values for centering data
 $scale - values for scaling data
 $cv - number of segments for cross-validation
-$alpha - significance level for Q2 residuals
+$alpha - significance level for Q residuals
 $calres - results (scores, etc) for calibration set
 $cvres - results for cross-validation
 $testres - results for test set
